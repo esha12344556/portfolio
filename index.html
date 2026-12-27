@@ -455,6 +455,17 @@
             }
         }
 
+        /* 2-column layout for the 2D animation section */
+        .cabinets.two-col {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @media (max-width: 780px) {
+            .cabinets.two-col {
+                grid-template-columns: 1fr;
+            }
+        }
+
         @media (max-width: 540px) {
             .cabinets {
                 grid-template-columns: 1fr 1fr;
@@ -781,6 +792,7 @@
             <a href="#quests">Quests</a>
             <a href="#sidequests">Games</a>
             <a href="#characters">Characters</a>
+            <a href="#2danimation">2D Animation</a>
             <a href="#designwork">Books</a>
             <a href="#3dart">3D Art</a>
             <a class="btn btn-primary" href="#contact">Contact</a>
@@ -852,6 +864,7 @@
             <h2>Where I've leveled up</h2>
         </div>
         <div class="quests">
+            <div class="quest-item"><div class="quest-card"><span class="role-time">Oct 2026 – Ongoing</span><h3>Game Designer</h3><p class="role-meta">Righsteps</p></div></div>
             <div class="quest-item"><div class="quest-card"><span class="role-time">Oct 2025 – Ongoing</span><h3>2D/3D Artist for Mobile Games</h3><p class="role-meta">Mediatiz Foundation</p></div></div>
             <div class="quest-item"><div class="quest-card"><span class="role-time">June 2024 – Sep 2024</span><h3>UI/UX Designer Intern (Remote)</h3><p class="role-meta">Nuexus</p></div></div>
             <div class="quest-item"><div class="quest-card"><span class="role-time">June 2024 – Sep 2024</span><h3>Graphic Designer Intern</h3><p class="role-meta">Grow Up Tech Solutions</p></div></div>
@@ -982,6 +995,45 @@
         </div>
         <div class="character-showcase">
             <div class="slideshow" data-slideshow data-name="Character Design" data-basename="characters/character" data-ext="png"></div>
+        </div>
+    </div>
+</section>
+
+<!-- ── 2D ANIMATION ── -->
+<section class="section reveal" id="2danimation">
+    <div class="wrap">
+        <div class="section-head">
+            <p class="eyebrow"><svg class="sparkle" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#C8F7DC"/></svg> In Motion</p>
+            <h2>2D Animation</h2>
+            <p>Click a card to play it, with sound.</p>
+        </div>
+
+        <div class="cabinets two-col">
+
+            <!-- The Runaway Bow -->
+            <div class="cabinet cab-1 has-video video-project">
+                <div class="marquee">Short Film</div>
+                <div class="screen">
+                    <video playsinline preload="none" poster="2d-animation/runaway-bow.jpg">
+                        <source src="2d-animation/runaway-bow.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <h3>The Runaway Bow</h3>
+                <p>A 30-second story about a girl whose bow has plans of its own, set in a sunny flower meadow.</p>
+            </div>
+
+            <!-- The Parrot and the Butterfly -->
+            <div class="cabinet cab-3 has-video video-project">
+                <div class="marquee">Character Animation</div>
+                <div class="screen">
+                    <video playsinline preload="none" poster="2d-animation/parrot-and-butterfly.jpg">
+                        <source src="2d-animation/parrot-and-butterfly.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <h3>The Parrot and the Butterfly</h3>
+                <p>A parrot meets a tickly little butterfly at sunset. One big sneeze later, they are best friends.</p>
+            </div>
+
         </div>
     </div>
 </section>
